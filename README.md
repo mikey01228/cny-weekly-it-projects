@@ -4,25 +4,28 @@ CNY Home Improvements IT automation, integrations, estimating systems, and weekl
 
 ## Latest Weekly Update
 
-- [November 25, 2026 — CNY IT & Automation Weekly Update](weekly-updates/2026-11-25.md)
+- [December 2, 2026 — CNY IT & Automation Weekly Update](weekly-updates/2026-12-02.md)
 
 ## Current Project Status
 
 | Project | Status | Current Focus |
 |---|---|---|
-| Leads & Sales Automation V2 | Active validation | Booked-job handoff, readiness timing, and regional workflow checks |
-| Lead and Sales Integrations | Final review | Reliable intake, matching, and controlled notifications |
+| Leads & Sales Automation V2 | Active monitoring | New York intake, regional routing, and controlled handoffs |
+| Lead and Sales Integrations | Final review | Reliable matching and safely controlled notifications |
 | Voice AI — New York | Active refinement | Request classification and staff-review handling |
-| New York Selections and Estimates | Targeted tests passed | Fresh-job validation, access checks, and estimator usability |
-| Florida Selections and Estimates | Targeted tests passed | Fresh-job validation, access checks, and estimator usability |
-| V5/V6 Job Creator | Final validation | Progress feedback, permissions, timing, and rollout readiness |
+| New York Selections and Estimates | Final validation | Fresh-job tests, access checks, and purchasing handoff |
+| Florida Selections and Estimates | Final validation | Inset/highlight transfer, fresh-job tests, and rollout checks |
+| V5/V6 Job Creator | Final validation | BOOKED/manual tests, permissions, timing, and rollout readiness |
+| Purchasing Handoff Pilot | Isolated pilot | Authorization, release trigger, and Ordered/Staged sign-offs |
 | Future Project Integration | Disabled draft | Safeguards and isolated testing before production |
-| CNY Website | Updates in review | Team content and Designs-page planning |
-| Operational Documentation | Active | File retention, permits, procedures, and employee guidance |
-| Weekly Documentation | Active | Management reports, testing notes, and next-step tracking |
+| CNY Website | Updates in review | Approved team and Designs-page updates |
+| Sales and Design Materials | Management review | Tub-to-shower guide selection and print adjustments |
+| Operational Documentation | Active | 2027 procedures, permits, testing, and staff guidance |
+| Weekly Documentation | Active | Management reports, project status, and next-step tracking |
 
 ## Weekly Updates
 
+- [December 2, 2026](weekly-updates/2026-12-02.md)
 - [November 25, 2026](weekly-updates/2026-11-25.md)
 - [November 18, 2026](weekly-updates/2026-11-18.md)
 - [November 11, 2026](weekly-updates/2026-11-11.md)
